@@ -8,6 +8,8 @@
 
 En 2025 : The Government of Jordan officially announces the launch of the Amra City development project during a site visit by the Prime Minister.
 <br/><br/>
+En 2024 : Syrian Opposition begins the 3-day long Battle of Aleppo as part of the 2024 Syrian opposition offensives in the Syrian civil war
+<br/><br/>
 En 2013 : LAM Mozambique Airlines 470 crashes in the Bwabata National Park in a pilot mass murder-suicide, killing all 33 people on board.
 <br/><br/>
 En 2009 : Maurice Clemmons shoots and kills four police officers inside a coffee shop in Lakewood, Washington.
@@ -103,6 +105,8 @@ En 561 : Following the death of King Chlothar I at Compiègne, his four sons, Ch
 En 528 : Antioch suffers its second major earthquake in two years, killing thousands and destroying its remaining edifice.
 <br/><br/>
 En 2025 : The Government of Jordan officially announces the launch of the Amra City development project during a site visit by the Prime Minister.
+<br/><br/>
+En 2024 : Syrian Opposition begins the 3-day long Battle of Aleppo as part of the 2024 Syrian opposition offensives in the Syrian civil war
 <br/><br/>
 En 2013 : LAM Mozambique Airlines 470 crashes in the Bwabata National Park in a pilot mass murder-suicide, killing all 33 people on board.
 <br/><br/>
