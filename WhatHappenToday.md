@@ -18,7 +18,7 @@ En 2015 : A firebomb is thrown into a restaurant in the Egyptian capital of Cair
 <br/><br/>
 En 2014 : Islamic insurgents kill three state police at a traffic circle before taking an empty school and a "press house" in Grozny. Ten state forces die with 28 injured in gun battles ending with ten insurgents killed.
 <br/><br/>
-En 2006 : Six black youths assault a white teenager in Jena, Louisiana.
+En 2006 : Six black teenagers assault a white teenager in Jena, Louisiana.
 <br/><br/>
 En 2005 : Tens of thousands of people in Hong Kong protest for democracy and call on the government to allow universal and equal suffrage.
 <br/><br/>
@@ -158,7 +158,7 @@ En 2015 : A firebomb is thrown into a restaurant in the Egyptian capital of Cair
 <br/><br/>
 En 2014 : Islamic insurgents kill three state police at a traffic circle before taking an empty school and a "press house" in Grozny. Ten state forces die with 28 injured in gun battles ending with ten insurgents killed.
 <br/><br/>
-En 2006 : Six black youths assault a white teenager in Jena, Louisiana.
+En 2006 : Six black teenagers assault a white teenager in Jena, Louisiana.
 <br/><br/>
 En 2005 : Tens of thousands of people in Hong Kong protest for democracy and call on the government to allow universal and equal suffrage.
 <br/><br/>
