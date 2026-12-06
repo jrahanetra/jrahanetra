@@ -18,7 +18,7 @@ En 1999 : A&M Records, Inc. v. Napster, Inc.: The Recording Industry Association
 <br/><br/>
 En 1998 : in Venezuela, Hugo Chávez is victorious in presidential elections.
 <br/><br/>
-En 1995 : The United States Food and Drug Administration approves Saquinavir, the first protease inhibitor to treat HIV/AIDS. Within 2 years of its approval, annual deaths from AIDS in the United States fall from over 50,000 to approximately 18,000.
+En 1995 : The United States Food and Drug Administration approves Saquinavir, the first protease inhibitor to treat HIV/AIDS. Within two years of its approval, annual deaths from AIDS in the United States fall from over 50,000 to approximately 18,000.
 <br/><br/>
 En 1992 : The Babri Masjid in Ayodhya, India, is demolished, leading to widespread riots causing the death of over 1,500 people.
 <br/><br/>
@@ -112,7 +112,7 @@ En 1999 : A&M Records, Inc. v. Napster, Inc.: The Recording Industry Association
 <br/><br/>
 En 1998 : in Venezuela, Hugo Chávez is victorious in presidential elections.
 <br/><br/>
-En 1995 : The United States Food and Drug Administration approves Saquinavir, the first protease inhibitor to treat HIV/AIDS. Within 2 years of its approval, annual deaths from AIDS in the United States fall from over 50,000 to approximately 18,000.
+En 1995 : The United States Food and Drug Administration approves Saquinavir, the first protease inhibitor to treat HIV/AIDS. Within two years of its approval, annual deaths from AIDS in the United States fall from over 50,000 to approximately 18,000.
 <br/><br/>
 En 1992 : The Babri Masjid in Ayodhya, India, is demolished, leading to widespread riots causing the death of over 1,500 people.
 <br/><br/>
