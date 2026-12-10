@@ -86,6 +86,8 @@ En 1896 : Alfred Jarry's Ubu Roi premieres in Paris. A riot breaks out at the en
 <br/><br/>
 En 1877 : Russo-Turkish War: The Russian Army captures Plevna after a 5-month siege. The garrison of 25,000 surviving Turks surrenders. The Russian victory is decisive for the outcome of the war and the Liberation of Bulgaria.
 <br/><br/>
+En 1869 : Approval of women's suffrage in Wyoming, the first U.S. territory to grant it.
+<br/><br/>
 En 1864 : American Civil War: Sherman's March to the Sea: Major General William Tecumseh Sherman's Union Army troops reach the outer Confederate defenses of Savannah, Georgia.
 <br/><br/>
 En 1861 : American Civil War: The Confederate States of America accept a rival state government's pronouncement that declares Kentucky to be the 12th state of the Confederacy.
@@ -195,6 +197,8 @@ En 1898 : Spanish–American War: The Treaty of Paris is signed, officially endi
 En 1896 : Alfred Jarry's Ubu Roi premieres in Paris. A riot breaks out at the end of the performance.
 <br/><br/>
 En 1877 : Russo-Turkish War: The Russian Army captures Plevna after a 5-month siege. The garrison of 25,000 surviving Turks surrenders. The Russian victory is decisive for the outcome of the war and the Liberation of Bulgaria.
+<br/><br/>
+En 1869 : Approval of women's suffrage in Wyoming, the first U.S. territory to grant it.
 <br/><br/>
 En 1864 : American Civil War: Sherman's March to the Sea: Major General William Tecumseh Sherman's Union Army troops reach the outer Confederate defenses of Savannah, Georgia.
 <br/><br/>
