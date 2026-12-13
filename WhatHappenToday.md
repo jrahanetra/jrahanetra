@@ -56,7 +56,7 @@ En 1938 : The Holocaust: The Neuengamme concentration camp opens in the Bergedor
 <br/><br/>
 En 1937 : Second Sino-Japanese War: Battle of Nanking: The city of Nanjing, defended by the National Revolutionary Army under the command of General Tang Shengzhi, falls to the Japanese. This is followed by the Nanking Massacre, in which Japanese troops rape and slaughter hundreds of thousands of civilians.
 <br/><br/>
-En 1901 : 2-31 seconds before the epoch: The date at which all fixed-width 32-bit date processors will have overflown to and display; the year 2038 problem.
+En 1901 : 2-31 seconds before the epoch: The date at which all fixed-width 32-bit date processors will have overflowed to and display; the year 2038 problem.
 <br/><br/>
 En 1864 : American Civil War: Sherman's March to the Sea: The Second Battle of Fort McAllister ends with the fort being seized by Union forces under General William B. Hazen, threatening the city of Savannah with investment.
 <br/><br/>
@@ -138,7 +138,7 @@ En 1938 : The Holocaust: The Neuengamme concentration camp opens in the Bergedor
 <br/><br/>
 En 1937 : Second Sino-Japanese War: Battle of Nanking: The city of Nanjing, defended by the National Revolutionary Army under the command of General Tang Shengzhi, falls to the Japanese. This is followed by the Nanking Massacre, in which Japanese troops rape and slaughter hundreds of thousands of civilians.
 <br/><br/>
-En 1901 : 2-31 seconds before the epoch: The date at which all fixed-width 32-bit date processors will have overflown to and display; the year 2038 problem.
+En 1901 : 2-31 seconds before the epoch: The date at which all fixed-width 32-bit date processors will have overflowed to and display; the year 2038 problem.
 <br/><br/>
 En 1864 : American Civil War: Sherman's March to the Sea: The Second Battle of Fort McAllister ends with the fort being seized by Union forces under General William B. Hazen, threatening the city of Savannah with investment.
 <br/><br/>
