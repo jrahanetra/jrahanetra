@@ -100,6 +100,8 @@ En 1837 : A fire in the Winter Palace of Saint Petersburg kills 30 guards.
 <br/><br/>
 En 1835 : The second Great Fire of New York destroys 53,000 square metres (13 acres) of New York City's Financial District.
 <br/><br/>
+En 1826 : The Old Church of Helsinki, designed by Carl Ludvig Engel, is consecrated by Dean Johan Borgström.
+<br/><br/>
 En 1819 : Simón Bolívar declares the independence of Gran Colombia in Angostura (now Ciudad Bolívar in Venezuela).
 <br/><br/>
 En 1812 : War of 1812: U.S. forces attack a Lenape village in the Battle of the Mississinewa.
@@ -231,6 +233,8 @@ En 1862 : American Civil War: General Ulysses S. Grant issues General Order No. 
 En 1837 : A fire in the Winter Palace of Saint Petersburg kills 30 guards.
 <br/><br/>
 En 1835 : The second Great Fire of New York destroys 53,000 square metres (13 acres) of New York City's Financial District.
+<br/><br/>
+En 1826 : The Old Church of Helsinki, designed by Carl Ludvig Engel, is consecrated by Dean Johan Borgström.
 <br/><br/>
 En 1819 : Simón Bolívar declares the independence of Gran Colombia in Angostura (now Ciudad Bolívar in Venezuela).
 <br/><br/>
