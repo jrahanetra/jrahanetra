@@ -64,7 +64,7 @@ En 1892 : The Nutcracker by Pyotr Ilyich Tchaikovsky premiers in Saint Petersbur
 <br/><br/>
 En 1878 : The Al-Thani family become the rulers of the state of Qatar.
 <br/><br/>
-En 1867 : A magnitude 7.0 earthquakes strikes off the coast of Taiwan, triggering a tsunami and killing at least 580 people.
+En 1867 : A magnitude 7.0 earthquake strikes off the coast of Taiwan, triggering a tsunami and killing at least 580 people.
 <br/><br/>
 En 1865 : US Secretary of State William Seward proclaims the adoption of the Thirteenth Amendment, prohibiting slavery throughout the United States.
 <br/><br/>
@@ -148,7 +148,7 @@ En 1892 : The Nutcracker by Pyotr Ilyich Tchaikovsky premiers in Saint Petersbur
 <br/><br/>
 En 1878 : The Al-Thani family become the rulers of the state of Qatar.
 <br/><br/>
-En 1867 : A magnitude 7.0 earthquakes strikes off the coast of Taiwan, triggering a tsunami and killing at least 580 people.
+En 1867 : A magnitude 7.0 earthquake strikes off the coast of Taiwan, triggering a tsunami and killing at least 580 people.
 <br/><br/>
 En 1865 : US Secretary of State William Seward proclaims the adoption of the Thirteenth Amendment, prohibiting slavery throughout the United States.
 <br/><br/>
