@@ -58,7 +58,7 @@ En 1917 : The resolution containing the language of the Eighteenth Amendment to 
 <br/><br/>
 En 1916 : World War I: The Battle of Verdun ends when the second French offensive pushes the Germans back two or three kilometres, causing them to cease their attacks.
 <br/><br/>
-En 1898 : Gaston de Chasseloup-Laubat sets the first officially recognized land speed record of 63.159 km/h (39.245 mph) in a Jeantaud electric car.
+En 1898 : Gaston de Chasseloup-Laubat sets the first officially recognized land speed record of 63.159 km/h (39.245 mph) in a Jeantaud electric car. [citation needed ]
 <br/><br/>
 En 1892 : The Nutcracker by Pyotr Ilyich Tchaikovsky premiers in Saint Petersburg, Russia.
 <br/><br/>
@@ -74,15 +74,15 @@ En 1845 : A British army under general Hugh Gough defeats a Sikh army in the bat
 <br/><br/>
 En 1833 : The national anthem of the Russian Empire, "God Save the Tsar!", is first performed.
 <br/><br/>
-En 1787 : New Jersey becomes the third state to ratify the U.S. Constitution.
+En 1787 : New Jersey becomes the third state to ratify the U.S. Constitution.[citation needed ]
 <br/><br/>
-En 1777 : The United States celebrates its first Thanksgiving, marking the recent victory by the American rebels over British General John Burgoyne at Saratoga in October.
+En 1777 : The United States celebrates its first Thanksgiving, marking the recent victory by the American rebels over British General John Burgoyne at Saratoga in October. [citation needed ]
 <br/><br/>
 En 1655 : The Whitehall Conference ends with the determination that there was no law preventing Jews from re-entering England after the Edict of Expulsion of 1290.
 <br/><br/>
-En 1622 : Portuguese forces score a military victory over the Kingdom of Kongo at the Battle of Mbumbi in present-day Angola.
+En 1622 : Portuguese forces score a military victory over the Kingdom of Kongo at the Battle of Mbumbi in present-day Angola. [citation needed ]
 <br/><br/>
-En 1499 : A rebellion breaks out in Alpujarras in response to the forced conversions of Muslims in Spain.
+En 1499 : A rebellion breaks out in Alpujarras in response to the forced conversions of Muslims in Spain. [citation needed ]
 <br/><br/>
 En 1352 : Election of pope Innocent VI following the death of pope Clement VI earlier that month.
 <br/><br/>
@@ -142,7 +142,7 @@ En 1917 : The resolution containing the language of the Eighteenth Amendment to 
 <br/><br/>
 En 1916 : World War I: The Battle of Verdun ends when the second French offensive pushes the Germans back two or three kilometres, causing them to cease their attacks.
 <br/><br/>
-En 1898 : Gaston de Chasseloup-Laubat sets the first officially recognized land speed record of 63.159 km/h (39.245 mph) in a Jeantaud electric car.
+En 1898 : Gaston de Chasseloup-Laubat sets the first officially recognized land speed record of 63.159 km/h (39.245 mph) in a Jeantaud electric car. [citation needed ]
 <br/><br/>
 En 1892 : The Nutcracker by Pyotr Ilyich Tchaikovsky premiers in Saint Petersburg, Russia.
 <br/><br/>
@@ -158,15 +158,15 @@ En 1845 : A British army under general Hugh Gough defeats a Sikh army in the bat
 <br/><br/>
 En 1833 : The national anthem of the Russian Empire, "God Save the Tsar!", is first performed.
 <br/><br/>
-En 1787 : New Jersey becomes the third state to ratify the U.S. Constitution.
+En 1787 : New Jersey becomes the third state to ratify the U.S. Constitution.[citation needed ]
 <br/><br/>
-En 1777 : The United States celebrates its first Thanksgiving, marking the recent victory by the American rebels over British General John Burgoyne at Saratoga in October.
+En 1777 : The United States celebrates its first Thanksgiving, marking the recent victory by the American rebels over British General John Burgoyne at Saratoga in October. [citation needed ]
 <br/><br/>
 En 1655 : The Whitehall Conference ends with the determination that there was no law preventing Jews from re-entering England after the Edict of Expulsion of 1290.
 <br/><br/>
-En 1622 : Portuguese forces score a military victory over the Kingdom of Kongo at the Battle of Mbumbi in present-day Angola.
+En 1622 : Portuguese forces score a military victory over the Kingdom of Kongo at the Battle of Mbumbi in present-day Angola. [citation needed ]
 <br/><br/>
-En 1499 : A rebellion breaks out in Alpujarras in response to the forced conversions of Muslims in Spain.
+En 1499 : A rebellion breaks out in Alpujarras in response to the forced conversions of Muslims in Spain. [citation needed ]
 <br/><br/>
 En 1352 : Election of pope Innocent VI following the death of pope Clement VI earlier that month.
 <br/><br/>
