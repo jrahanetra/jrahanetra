@@ -6,6 +6,8 @@
 <hr/>
 <h1> What happen this day 19/12 ?(Hover on the year)</h1>
 
+En 2025 : Protests following the death of right-wing political leader Sharif Osman Hadi erupt into arson attacks in Dhaka, Bangladesh, destroying the offices of the major newspapers Prothom Alo and The Daily Star.
+<br/><br/>
 En 2016 : Russian ambassador to Turkey Andrei Karlov is assassinated while at an art exhibition in Ankara. The assassin, Mevlüt Mert Altıntaş, is shot and killed by a Turkish guard.
 <br/><br/>
 En 2016 : A vehicular attack in Berlin, Germany, kills 12 and injures 56 people at a Christmas market.
@@ -107,6 +109,8 @@ En 1187 : Pope Clement III is elected.
 En 1154 : Henry II of England is crowned at Westminster Abbey.
 <br/><br/>
 En 653 : Pope Martin I, having been abducted by Byzantine authorities from Rome for his opposition to Monothelitism, is tried in Constantinople.
+<br/><br/>
+En 2025 : Protests following the death of right-wing political leader Sharif Osman Hadi erupt into arson attacks in Dhaka, Bangladesh, destroying the offices of the major newspapers Prothom Alo and The Daily Star.
 <br/><br/>
 En 2016 : Russian ambassador to Turkey Andrei Karlov is assassinated while at an art exhibition in Ankara. The assassin, Mevlüt Mert Altıntaş, is shot and killed by a Turkish guard.
 <br/><br/>
